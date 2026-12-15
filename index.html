@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Garasi Jaya Motor - Servis, Ban & Sparepart Motor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              500: '#f97316',
+              600: '#ea580c',
+              700: '#c2410c',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-zinc-950 text-zinc-100 font-sans antialiased">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 bg-zinc-950/90 backdrop-blur border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-lg bg-brand-600 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-brand-600/30">
+          <i class="fa-solid fa-wrench"></i>
+        </div>
+        <span class="font-extrabold text-xl tracking-tight">GARASI <span class="text-brand-500">JAYA MOTOR</span></span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-300">
+        <a href="#profil" class="hover:text-brand-500 transition">Profil Bengkel</a>
+        <a href="#layanan" class="hover:text-brand-500 transition">Layanan & Harga</a>
+        <a href="#katalog" class="hover:text-brand-500 transition">Katalog Ban & Sparepart</a>
+        <a href="#booking" class="hover:text-brand-500 transition">Booking & WA</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#booking" class="bg-brand-600 hover:bg-brand-500 text-white text-sm font-semibold px-4 py-2 rounded-lg transition shadow-md shadow-brand-600/20">
+          Booking Servis
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden border-b border-zinc-800 bg-gradient-to-br from-zinc-950 via-zinc-900 to-zinc-950 py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-500/10 border border-brand-500/30 text-brand-500 text-xs font-semibold uppercase tracking-wider mb-5">
+          <i class="fa-solid fa-bolt"></i> Mekanik Bersertifikat & Sparepart Original
+        </span>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+          Usaha bengkel Rizki Aulia <span class="text-brand-500">Berkah Barokah</span>
+        </h1>
+        <p class="text-zinc-400 text-lg leading-relaxed mb-8 max-w-xl">
+          Melayani servis berkala, tune-up injeksi, servis CVT, ganti oli, hingga penyediaan ban tubeless dan sparepart original bergaransi untuk semua tipe motor harian maupun sport.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#booking" class="px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold transition flex items-center gap-2 shadow-lg shadow-brand-600/25">
+            <i class="fa-regular fa-calendar-check"></i> Simulasi Booking Sekarang
+          </a>
+          <a href="https://wa.me/6281234567890?text=Halo%20Garasi%20Jaya%20Motor,%20saya%20mau%20tanya%20servis%20/%20sparepart" target="_blank" class="px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold transition flex items-center gap-2 shadow-lg shadow-emerald-600/20">
+            <i class="fa-brands fa-whatsapp text-xl"></i> Chat WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="rounded-2xl overflow-hidden border border-zinc-800 shadow-2xl bg-zinc-900">
+          <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1000&q=80" alt="Bengkel Motor Garasi Jaya" class="w-full h-80 sm:h-96 object-cover opacity-90" />
+          <div class="p-5 bg-zinc-900/95 border-t border-zinc-800 grid grid-cols-3 gap-4 text-center">
+            <div>
+              <p class="text-2xl font-extrabold text-brand-500">10+ Thn</p>
+              <p class="text-xs text-zinc-400">Pengalaman</p>
+            </div>
+            <div>
+              <p class="text-2xl font-extrabold text-white">100%</p>
+              <p class="text-xs text-zinc-400">Part Original</p>
+            </div>
+            <div>
+              <p class="text-2xl font-extrabold text-emerald-400">4.9 ★</p>
+              <p class="text-xs text-zinc-400">Rating Pelanggan</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Profil Bengkel -->
+  <section id="profil" class="py-20 border-b border-zinc-800 bg-zinc-900/40">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <h2 class="text-3xl font-extrabold mb-3">Profil <span class="text-brand-500">Garasi Jaya Motor</span></h2>
+        <p class="text-zinc-400">Bengkel modern dengan peralatan diagnostik standar pabrikan, ruang tunggu nyaman ber-AC, dan transparansi estimasi biaya sebelum pengerjaan.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="p-6 rounded-2xl bg-zinc-900 border border-zinc-800">
+          <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Peralatan Modern & Lengkap</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Dilengkapi scanner injeksi (FI), mesin tire changer otomatis (anti lecet velg), dan ultrasonic injector cleaner.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-zinc-900 border border-zinc-800">
+          <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Garansi Servis 14 Hari</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Setiap pengerjaan servis dan pemasangan sparepart dilindungi garansi resmi bengkel demi kenyamanan berkendara Anda.</p>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-zinc-900 border border-zinc-800">
+          <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center text-xl mb-4">
+            <i class="fa-solid fa-location-dot"></i>
+          </div>
+          <h3 class="text-lg font-bold mb-2">Lokasi Bireuen & Jam Operasional 23.00 WIB</h3>
+          <p class="text-sm text-zinc-400 leading-relaxed">Jl. Medan Banda Aceh Bireuen kota Juang <br><span class="text-zinc-200 font-semibold">Buka Setiap Hari:</span> 08.00 – 18.00 WIB.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daftar Layanan & Harga Servis -->
+  <section id="layanan" class="py-20 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+        <div>
+          <h2 class="text-3xl font-extrabold mb-3">Daftar Layanan & <span class="text-brand-500">Harga Servis</span></h2>
+          <p class="text-zinc-400">Pilih paket servis atau klik layanan untuk langsung mengisi formulir booking.</p>
+        </div>
+      </div>
+
+      <!-- Paket Servis -->
+      <div class="grid md:grid-cols-3 gap-6 mb-12">
+        <div class="p-6 rounded-2xl bg-zinc-900 border border-zinc-800 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-zinc-400">Paket Harian</span>
+            <h3 class="text-xl font-bold mt-1 mb-2">Servis Ringan Tune-Up</h3>
+            <p class="text-3xl font-extrabold text-brand-500 mb-4">Rp 65.000</p>
+            <ul class="space-y-2.5 text-sm text-zinc-300 mb-6">
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Pembersihan Throttle Body / Karbu</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Cek & Pembersihan Filter Udara</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Setel Rem, Rantai & Tekanan Ban</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Reset ECU / Scanner Injeksi</li>
+            </ul>
+          </div>
+          <button onclick="pilihLayanan('Servis Ringan Tune-Up (Rp 65.000)')" class="w-full py-2.5 rounded-xl bg-zinc-800 hover:bg-brand-600 text-white font-semibold transition">
+            Pilih Paket Ini
+          </button>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-zinc-900 border-2 border-brand-500 relative flex flex-col justify-between shadow-xl shadow-brand-500/10">
+          <span class="absolute -top-3 right-6 bg-brand-600 text-white text-xs font-bold px-3 py-1 rounded-full">TERLARIS</span>
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-400">Paket Matic Favorit</span>
+            <h3 class="text-xl font-bold mt-1 mb-2">Servis Lengkap + CVT</h3>
+            <p class="text-3xl font-extrabold text-brand-500 mb-4">Rp 115.000</p>
+            <ul class="space-y-2.5 text-sm text-zinc-300 mb-6">
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Semua Item Servis Ringan</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Bongkar & Bersih Area CVT</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Cek Roller, V-Belt & Kampas Ganda</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Pemberian Grease CVT High-Temp</li>
+            </ul>
+          </div>
+          <button onclick="pilihLayanan('Servis Lengkap + CVT (Rp 115.000)')" class="w-full py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold transition">
+            Pilih Paket Ini
+          </button>
+        </div>
+
+        <div class="p-6 rounded-2xl bg-zinc-900 border border-zinc-800 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-zinc-400">Performa Maksimal</span>
+            <h3 class="text-xl font-bold mt-1 mb-2">Servis Besar / Overhaul</h3>
+            <p class="text-3xl font-extrabold text-brand-500 mb-4">Rp 350.000</p>
+            <ul class="space-y-2.5 text-sm text-zinc-300 mb-6">
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Skir Klep & Bersih Ruang Bakar</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Cek Kompresi & Piston</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Ganti Paking Top Set (Jasa)</li>
+              <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>Kalibrasi Injektor Ultrasonic</li>
+            </ul>
+          </div>
+          <button onclick="pilihLayanan('Servis Besar / Overhaul (Rp 350.000)')" class="w-full py-2.5 rounded-xl bg-zinc-800 hover:bg-brand-600 text-white font-semibold transition">
+            Pilih Paket Ini
+          </button>
+        </div>
+      </div>
+
+      <!-- Tabel Jasa Satuan -->
+      <div class="bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden">
+        <div class="px-6 py-4 border-b border-zinc-800 flex items-center justify-between">
+          <h3 class="font-bold text-lg">Daftar Harga Jasa Satuan</h3>
+          <span class="text-xs text-zinc-400">*Harga jasa di luar sparepart</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-zinc-950/60 text-zinc-400 uppercase text-xs">
+              <tr>
+                <th class="px-6 py-3.5">Jenis Layanan</th>
+                <th class="px-6 py-3.5">Estimasi Waktu</th>
+                <th class="px-6 py-3.5">Biaya Jasa</th>
+                <th class="px-6 py-3.5 text-right">Aksi</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-zinc-800">
+              <tr class="hover:bg-zinc-800/40">
+                <td class="px-6 py-4 font-medium">Ganti Oli Mesin + Oli Gardan</td>
+                <td class="px-6 py-4 text-zinc-400">15 Menit</td>
+                <td class="px-6 py-4 font-bold text-brand-400">Gratis (Beli Oli di Bengkel)</td>
+                <td class="px-6 py-4 text-right"><button onclick="pilihLayanan('Ganti Oli Mesin + Gardan')" class="text-brand-500 hover:underline font-semibold">Booking</button></td>
+              </tr>
+              <tr class="hover:bg-zinc-800/40">
+                <td class="px-6 py-4 font-medium">Ganti Ban Tubeless (Mesin Tire Changer)</td>
+                <td class="px-6 py-4 text-zinc-400">20 Menit</td>
+                <td class="px-6 py-4 font-bold text-brand-400">Rp 100.000 / ban</td>
+                <td class="px-6 py-4 text-right"><button onclick="pilihLayanan('Ganti Ban Tubeless (Rp 20.000)')" class="text-brand-500 hover:underline font-semibold">Booking</button></td>
+              </tr>
+              <tr class="hover:bg-zinc-800/40">
+                <td class="px-6 py-4 font-medium">Ganti Kampas Rem Depan / Belakang</td>
+                <td class="px-6 py-4 text-zinc-400">20 Menit</td>
+                <td class="px-6 py-4 font-bold text-brand-400">Rp 50.000</td>
+                <td class="px-6 py-4 text-right"><button onclick="pilihLayanan('Ganti Kampas Rem (Rp 25.000)')" class="text-brand-500 hover:underline font-semibold">Booking</button></td>
+              </tr>
+              <tr class="hover:bg-zinc-800/40">
+                <td class="px-6 py-4 font-medium">Ganti Gear Set & Rantai</td>
+                <td class="px-6 py-4 text-zinc-400">30 Menit</td>
+                <td class="px-6 py-4 font-bold text-brand-400">Rp 30.000</td>
+                <td class="px-6 py-4 text-right"><button onclick="pilihLayanan('Ganti Gear Set & Rantai (Rp 35.000)')" class="text-brand-500 hover:underline font-semibold">Booking</button></td>
+              </tr>
+              <tr class="hover:bg-zinc-800/40">
+                <td class="px-6 py-4 font-medium">Servis Shockbreaker Depan (Ganti Oli & Seal)</td>
+                <td class="px-6 py-4 text-zinc-400">45 Menit</td>
+                <td class="px-6 py-4 font-bold text-brand-400">Rp 70.000</td>
+                <td class="px-6 py-4 text-right"><button onclick="pilihLayanan('Servis Shockbreaker Depan (Rp 75.000)')" class="text-brand-500 hover:underline font-semibold">Booking</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Katalog Produk Ban & Sparepart -->
+  <section id="katalog" class="py-20 border-b border-zinc-800 bg-zinc-900/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+        <div>
+          <h2 class="text-3xl font-extrabold mb-3">Katalog Foto <span class="text-brand-500">Ban & Sparepart</span></h2>
+          <p class="text-zinc-400">Stok ready di bengkel. Bisa langsung pasang atau pesan via WhatsApp.</p>
+        </div>
+
+        <!-- Filter & Search -->
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input type="text" id="searchInput" onkeyup="filterProduk()" placeholder="Cari ban, oli, kampas..." class="px-4 py-2.5 rounded-xl bg-zinc-900 border border-zinc-700 text-sm focus:outline-none focus:border-brand-500" />
+          <div class="flex gap-2">
+            <button onclick="setKategori('semua', this)" class="kat-btn active px-4 py-2 rounded-xl text-xs font-bold bg-brand-600 text-white transition">Semua</button>
+            <button onclick="setKategori('ban', this)" class="kat-btn px-4 py-2 rounded-xl text-xs font-bold bg-zinc-800 text-zinc-300 hover:bg-zinc-700 transition">Ban Motor</button>
+            <button onclick="setKategori('sparepart', this)" class="kat-btn px-4 py-2 rounded-xl text-xs font-bold bg-zinc-800 text-zinc-300 hover:bg-zinc-700 transition">Sparepart</button>
+            <button onclick="setKategori('oli', this)" class="kat-btn px-4 py-2 rounded-xl text-xs font-bold bg-zinc-800 text-zinc-300 hover:bg-zinc-700 transition">Oli & Cairan</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid Produk -->
+      <div id="produkGrid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- Form Booking Simulasi & Kontak WA -->
+  <section id="booking" class="py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Form -->
+        <div class="lg:col-span-7 bg-zinc-900 border border-zinc-800 rounded-2xl p-6 sm:p-8">
+          <h2 class="text-2xl font-extrabold mb-2">Simulasi <span class="text-brand-500">Booking Servis</span></h2>
+          <p class="text-sm text-zinc-400 mb-6">Isi data motor Anda untuk mendapatkan nomor antrean digital dan konfirmasi langsung ke WhatsApp bengkel.</p>
+
+          <form id="bookingForm" onsubmit="prosesBooking(event)" class="space-y-4">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Nama Lengkap Rizki Aulia</label>
+                <input type="text" id="nama" required placeholder="Contoh: Budi Santoso" class="w-full px-4 py-2.5 rounded-xl bg-zinc-950 border border-zinc-800 focus:border-brand-500 focus:outline-none text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Nomor WhatsApp</label>
+                <input type="tel" id="noWa" required placeholder="081269074809" class="w-full px-4 py-2.5 rounded-xl bg-zinc-950 border border-zinc-800 focus:border-brand-500 focus:outline-none text-sm" />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Tipe Motor</label>
+                <input type="text" id="motor" required placeholder="Contoh: Vario 160 / NMAX / CBR150R" class="w-full px-4 py-2.5 rounded-xl bg-zinc-950 border border-zinc-800 focus:border-brand-500 focus:outline-none text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Tanggal & Jam Kedatangan </label>
+                <input type="datetime-local" id="jadwal" required class="w-full px-4 py-2.5 rounded-xl bg-zinc-950 border border-zinc-800 focus:border-brand-500 focus:outline-none text-sm" />
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Pilihan Layanan / Produk</label>
+              <input type="text" id="layananDipilih" required placeholder="Pilih dari daftar layanan atau ketik manual..." class="w-full px-4 py-2.5 rounded-xl bg-zinc-950 border border-zinc-800 focus:border-brand-500 focus:outline-none text-sm" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-semibold uppercase text-zinc-400 mb-1.5">Keluhan Tambahan (Opsional)</label>
+              <textarea id="keluhan" rows="3" placeholder="Contoh: Tarikan awal gredek, sekalian cek kampas rem..." class="w-full px-4 py-2.5 rounded-xl bg-zinc-950 border border-zinc-800 focus:border-brand-500 focus:outline-none text-sm"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold transition shadow-lg shadow-brand-600/20">
+              Buat Tiket Simulasi Booking
+            </button>
+          </form>
+        </div>
+
+        <!-- Hasil Simulasi Tiket & Kontak WA -->
+        <div class="lg:col-span-5 space-y-6">
+          <div id="tiketBox" class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6 sm:p-8">
+            <div class="flex items-center justify-between border-b border-zinc-800 pb-4 mb-4">
+              <div>
+                <span class="text-xs font-bold text-brand-500 uppercase">Tiket Antrean Digital</span>
+                <h3 id="kodeBooking" class="text-2xl font-extrabold mt-0.5">#GJM-2026-001</h3>
+              </div>
+              <span id="statusTiket" class="px-3 py-1 rounded-full text-xs font-bold bg-zinc-800 text-zinc-300">Menunggu Input</span>
+            </div>
+
+            <div id="detailTiket" class="space-y-3 text-sm text-zinc-300 mb-6">
+              <p class="text-zinc-400 italic">Silakan isi form di samping untuk melihat simulasi tiket booking Anda dan mengirimkannya ke WhatsApp admin.</p>
+            </div>
+
+            <a id="btnKirimWa" href="https://wa.me/6281269074809?text=Halo%20Garasi%20Jaya%20Motor,%20saya%20ingin%20konsultasi%20servis%20motor." target="_blank" class="w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-600/20">
+              <i class="fa-brands fa-whatsapp text-xl"></i> Kirim Booking ke WhatsApp
+            </a>
+          </div>
+
+          <!-- Info Kontak Langsung -->
+          <div class="bg-zinc-900 border border-zinc-800 rounded-2xl p-6">
+            <h4 class="font-bold mb-3">Kontak Darurat & Layanan Towing</h4>
+            <p class="text-sm text-zinc-400 mb-4">Motor mogok di jalan? Hubungi tim mekanik keliling kami untuk area kota dan sekitarnya.</p>
+            <div class="flex items-center justify-between text-sm">
+              <span class="text-zinc-300"><i class="fa-solid fa-phone text-brand-500 mr-2"></i>0812-6907-4809</span>
+              <span class="text-emerald-400 font-semibold">Online 08.00 - 23.00</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-800 py-8 text-center text-sm text-zinc-500">
+    <p>&copy; 2026 Garasi Jaya Motor. Dibuat dengan Tailwind CSS.</p>
+  </footer>
+
+  <script>
+    const daftarProduk = [
+      {
+        nama: "Ban Tubeless Matic 90/90-14",
+        kategori: "ban",
+        merk: "Pirelli Diablo Rosso Sport",
+        harga: "Rp 215.000",
+        stok: "Ready Stok",
+        foto: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        nama: "Ban Tubeless Sport 120/70-17",
+        kategori: "ban",
+        merk: "Michelin Pilot Street 2",
+        harga: "Rp 645.000",
+        stok: "Ready Stok",
+        foto: "https://images.unsplash.com/photo-1558981403-c5f9899a28bc?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        nama: "Ban Tubeless Ring 14 100/80-14",
+        kategori: "ban",
+        merk: "FDR Sport XR Evo",
+        harga: "Rp 285.000",
+        stok: "Ready Stok",
+        foto: "https://images.unsplash.com/photo-1609630875171-b1321377ee65?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        nama: "Kampas Rem Cakram Depan",
+        kategori: "sparepart",
+        merk: "Original Honda / Yamaha",
+        harga: "Rp 65.000",
+        stok: "Ready Stok",
+        foto: "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        nama: "Paket V-Belt + Roller CVT",
+        kategori: "sparepart",
+        merk: "Original Pabrikan",
+        harga: "Rp 185.000",
+        stok: "Ready Stok",
+        foto: "https://images.unsplash.com/photo-1530046339160-ce3e530c7d2f?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        nama: "Aki Kering Motor 12V 5Ah",
+        kategori: "sparepart",
+        merk: "Yuasa / GS Astra MF",
+        harga: "Rp 240.000",
+        stok: "Ready Stok",
+        foto: "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        nama: "Oli Mesin Full Synthetic 10W-40",
+        kategori: "oli",
+        merk: "Motul 5100 4T (1L)",
+        harga: "Rp 145.000",
+        stok: "Ready Stok",
+        foto: "https://images.unsplash.com/photo-1635073908681-b4dfbd6015e8?auto=format&fit=crop&w=600&q=80"
+      },
+      {
+        nama: "Oli Matic Scooter 10W-30 + Gardan",
+        kategori: "oli",
+        merk: "Shell Advance AX7 Scooter",
+        harga: "Rp 78.000",
+        stok: "Ready Stok",
+        foto: "https://images.unsplash.com/photo-1600706432502-77a0e2e32790?auto=format&fit=crop&w=600&q=80"
+      }
+    ];
+
+    let kategoriAktif = 'semua';
+
+    function renderProduk() {
+      const grid = document.getElementById('produkGrid');
+      const keyword = document.getElementById('searchInput').value.toLowerCase();
+
+      const filtered = daftarProduk.filter(item => {
+        const cocokKategori = kategoriAktif === 'semua' || item.kategori === kategoriAktif;
+        const cocokKeyword = item.nama.toLowerCase().includes(keyword) || item.merk.toLowerCase().includes(keyword);
+        return cocokKategori && cocokKeyword;
+      });
+
+      grid.innerHTML = filtered.map(item => `
+        <div class="bg-zinc-900 border border-zinc-800 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-brand-500/60 transition group">
+          <div>
+            <div class="relative h-48 overflow-hidden bg-zinc-800">
+              <img src="${item.foto}" alt="${item.nama}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md text-[11px] font-bold uppercase bg-zinc-950/80 text-brand-400 border border-zinc-700">
+                ${item.kategori}
+              </span>
+            </div>
+            <div class="p-5">
+              <p class="text-xs text-zinc-400 mb-1">${item.merk}</p>
+              <h3 class="font-bold text-base mb-2 leading-snug">${item.nama}</h3>
+              <p class="text-lg font-extrabold text-brand-500">${item.harga}</p>
+            </div>
+          </div>
+          <div class="px-5 pb-5 pt-2 flex gap-2">
+            <button onclick="pilihLayanan('Beli/Pasang: ${item.nama} (${item.harga})')" class="flex-1 py-2 rounded-lg bg-zinc-800 hover:bg-brand-600 text-xs font-bold transition">
+              + Booking Pasang
+            </button>
+            <a href="https://wa.me/6281234567890?text=Halo%20Garasi%20Jaya%20Motor,%20apakah%20stok%20${encodeURIComponent(item.nama)}%20(${encodeURIComponent(item.harga)})%20masih%20ready?" target="_blank" class="px-3 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-sm flex items-center justify-center transition" title="Tanya via WA">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function setKategori(kat, btn) {
+      kategoriAktif = kat;
+      document.querySelectorAll('.kat-btn').forEach(b => {
+        b.classList.remove('bg-brand-600', 'text-white');
+        b.classList.add('bg-zinc-800', 'text-zinc-300');
+      });
+      btn.classList.remove('bg-zinc-800', 'text-zinc-300');
+      btn.classList.add('bg-brand-600', 'text-white');
+      renderProduk();
+    }
+
+    function filterProduk() {
+      renderProduk();
+    }
+
+    function pilihLayanan(namaLayanan) {
+      document.getElementById('layananDipilih').value = namaLayanan;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function prosesBooking(e) {
+      e.preventDefault();
+      const nama = document.getElementById('nama').value;
+      const noWa = document.getElementById('noWa').value;
+      const motor = document.getElementById('motor').value;
+      const jadwal = document.getElementById('jadwal').value.replace('T', ' ');
+      const layanan = document.getElementById('layananDipilih').value;
+      const keluhan = document.getElementById('keluhan').value || '-';
+
+      const randomNum = Math.floor(100 + Math.random() * 900);
+      const kode = `#GJM-2026-${randomNum}`;
+
+      document.getElementById('kodeBooking').innerText = kode;
+      const statusEl = document.getElementById('statusTiket');
+      statusEl.innerText = 'Siap Konfirmasi WA';
+      statusEl.className = 'px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-400';
+
+      document.getElementById('detailTiket').innerHTML = `
+        <div class="flex justify-between"><span class="text-zinc-400">Nama:</span><span class="font-semibold">${nama}</span></div>
+        <div class="flex justify-between"><span class="text-zinc-400">Motor:</span><span class="font-semibold">${motor}</span></div>
+        <div class="flex justify-between"><span class="text-zinc-400">Jadwal:</span><span class="font-semibold">${jadwal}</span></div>
+        <div class="flex justify-between"><span class="text-zinc-400">Layanan:</span><span class="font-semibold text-brand-400 text-right">${layanan}</span></div>
+        <div class="pt-2 border-t border-zinc-800"><span class="text-zinc-400 block text-xs">Keluhan:</span><span>${keluhan}</span></div>
+      `;
+
+      const pesanWa = `Halo Garasi Jaya Motor, saya mau konfirmasi Booking Servis:%0A%0A*Kode:* ${kode}%0A*Nama:* ${nama}%0A*No WA:* ${noWa}%0A*Motor:* ${motor}%0A*Jadwal:* ${jadwal}%0A*Layanan/Produk:* ${layanan}%0A*Keluhan:* ${keluhan}`;
+      document.getElementById('btnKirimWa').href = `https://wa.me/6281234567890?text=${pesanWa}`;
+    }
+
+    renderProduk();
+  </script>
+</body>
+</html>
